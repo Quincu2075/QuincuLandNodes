@@ -1,0 +1,38 @@
+name: QuincuLandNodes
+version: 0.1.1
+main: me.quincu.quinculandnodes.QuincuLandNodes
+api-version: '1.21'
+depend:
+  - squaremap
+  - FancyHolograms
+  - Lands
+  - NBTAPI
+  - CoreProtect
+softdepend:
+  - ExcellentCrates
+permissions:
+  nodes.declarewar:
+    description: Be able to declare wars in the GUI.
+commands:
+  settickdelay:
+    description: Test wars in low TPS environments
+  nodewar:
+    aliases:
+      - nodeswar
+      - tilewar
+      - tilewars
+    description: Access the nodes war menu
+  node:
+    aliases:
+      - nodes
+      - tile
+      - tiles
+    description: Primary node command
+  nodeadmin:
+    aliases:
+      - nodesadmin
+      - tileadmin
+      - tilesadmin
+    description: Admin commands for nodes
+  nodesetup:
+    description: Setup a node

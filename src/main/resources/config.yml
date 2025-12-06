@@ -1,0 +1,11 @@
+#Should only lands camps be able to be used to declare war on nodes?
+onlyCamps: false
+
+#Minimum Chunks
+minChunks: 8
+
+#Discord webhook
+discord: "none"
+
+#Optional ExcellentCrates key to be put into node barrel for payment
+cratekey: "none"
